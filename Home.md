@@ -1,1 +1,3 @@
-[Configuration details](wiki/Configuration-details)
+Introduction
+
+* [Configuration details](wiki/Configuration-details)
