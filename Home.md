@@ -1,1 +1,1 @@
-Welcome to the netty-socketio wiki!
+[Configuration details](https://github.com/mrniko/netty-socketio/wiki/Configuration-details)
