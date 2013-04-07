@@ -1,1 +1,1 @@
-[Configuration details](https://github.com/mrniko/netty-socketio/wiki/Configuration-details)
+[Configuration details](Configuration-details)
