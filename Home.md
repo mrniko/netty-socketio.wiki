@@ -1,1 +1,1 @@
-[Configuration details](Configuration-details)
+[Configuration details](wiki/Configuration-details)
