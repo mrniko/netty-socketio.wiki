@@ -8,8 +8,10 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setPort** The port the socket.io server will listen to
 * **setJsonTypeFieldName** defaults to "@class"
 * **setJsonSupport** Allows to setup custom implementation of JSON serialization/deserialization. See JsonSupport
-* **setBossExecutor** Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
-* **setWorkerExecutor** Sets the WorkerExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
+* _**setBossExecutor** Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()_ (removed from 1.5)
+* _**setWorkerExecutor** Sets the WorkerExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()_ (removed from 1.5)
+* **setBossThreads** boss-threads amount for netty (added in 1.5)
+* **setWorkerThreads** worker-threads amount for netty (added in 1.5)
 * **setHeartbeatInterval** Heartbeat interval (in seconds), defaults to 25
 * **setHeartbeatTimeout** Heartbeat timeout (in seconds), defaults to 60. Use 0 to disable it
 * **setHeartbeatThreadPoolSize** Heartbeat thread pool size, defaults to 2 times the "available processors" at runtime
