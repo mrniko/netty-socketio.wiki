@@ -8,10 +8,13 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setPort** The port the socket.io server will listen to
 * **setJsonTypeFieldName** defaults to "@class"
 * **setJsonSupport** Allows to setup custom implementation of JSON serialization/deserialization. See JsonSupport
+
+* _**setPreferDirectBuffer** (added in 1.5 version) Buffer allocation method used during packet encoding
 * _**setBossExecutor** (removed from 1.5 version)_ Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
 * _**setWorkerExecutor** (removed from 1.5 version)_ Sets the WorkerExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
 * **setBossThreads** (added in 1.5 version) boss-threads amount for netty
 * **setWorkerThreads** (added in 1.5 version) worker-threads amount for netty
+
 * **setHeartbeatInterval** Heartbeat interval (in seconds), defaults to 25
 * **setHeartbeatTimeout** Heartbeat timeout (in seconds), defaults to 60. Use 0 to disable it
 * **setHeartbeatThreadPoolSize** Heartbeat thread pool size, defaults to 2 times the "available processors" at runtime
@@ -20,8 +23,10 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setAllowCustomRequests** Allow to service custom requests that differ from socket.io protocol, defaults to false.
      * If true, add own handler which handle custom requests in order to avoid hang connections.
 * **setPollingDuration** Polling interval for XHR transport (in seconds), defaults to 20
+
 * **setKeyStorePassword** SSL key store password (for secure connections)
 * **setKeyStore** SSL key store stream, maybe appointed to any source
+
 * **setMaxHttpContentLength** Set maximum HTTP content length limit, defaults to 64KB. 
      * If the length of the aggregated content exceeds this value, a TooLongFrameException will be raised.
 * **setTransports**  Transports supported by server, defaults to [Transport.WEBSOCKET, Transport.FLASHSOCKET, Transport.XHRPOLLING]. Cannot be empty list
