@@ -8,7 +8,7 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setPort** The port the socket.io server will listen to
 * **setJsonTypeFieldName** defaults to "@class"
 * **setJsonSupport** Allows to setup custom implementation of JSON serialization/deserialization. See JsonSupport
-* **setPreferDirectBuffer** (added in 1.5 version) Buffer allocation method used during packet encoding
+* **setPreferDirectBuffer** (added in 1.5 version) Buffer allocation method used during packet encoding. Defaults to true.
 * _**setBossExecutor** (removed from 1.5 version)_ Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
 * _**setWorkerExecutor** (removed from 1.5 version)_ Sets the WorkerExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
 * **setBossThreads** (added in 1.5 version) boss-threads amount for netty
