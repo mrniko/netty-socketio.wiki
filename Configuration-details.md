@@ -8,6 +8,7 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setPort** The port the socket.io server will listen to
 * **setJsonTypeFieldName** defaults to "@class"
 * **setJsonSupport** Allows to setup custom implementation of JSON serialization/deserialization. See JsonSupport
+* **setAuthorizationListener** Authorization listener invoked on every handshake. Accepts all clients by default.
 * **setStoreFactory** Client store and pubsub factory, used to store session data and implements distributed pubsub. Defaults to MemoryStoreFactory, but RedisStoreFactory and HazelcastStoreFactory also implemented.
 * **setPreferDirectBuffer** (added in 1.5 version) Buffer allocation method used during packet encoding. Defaults to true.
 * _**setBossExecutor** (removed from 1.5 version)_ Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
