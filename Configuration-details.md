@@ -11,13 +11,10 @@ Netty-socketio can be configured by means of a Configuration object provided dur
 * **setAuthorizationListener** Authorization listener invoked on every handshake. Accepts all clients by default.
 * **setStoreFactory** Client store and pubsub factory, used to store session data and implements distributed pubsub. Defaults to MemoryStoreFactory, but RedisStoreFactory and HazelcastStoreFactory also implemented.
 * **setPreferDirectBuffer** (added in 1.5 version) Buffer allocation method used during packet encoding. Defaults to true.
-* _**setBossExecutor** (removed from 1.5 version)_ Sets the BossExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
-* _**setWorkerExecutor** (removed from 1.5 version)_ Sets the WorkerExecutor of underlying NioServer, defaults to Executors.newCachedThreadPool()
 * **setBossThreads** (added in 1.5 version) boss-threads amount for netty
 * **setWorkerThreads** (added in 1.5 version) worker-threads amount for netty
 * **setHeartbeatInterval** Heartbeat interval (in seconds), defaults to 25
 * **setHeartbeatTimeout** Heartbeat timeout (in seconds), defaults to 60. Use 0 to disable it
-* **setHeartbeatThreadPoolSize** Heartbeat thread pool size, defaults to 2 times the "available processors" at runtime
 * **setCloseTimeout** Channel close timeout (in seconds) due to inactivity, defaults to 60
 * **setContext** Namespace, defaults to "/socket.io"
 * **setAllowCustomRequests** Allow to service custom requests that differ from socket.io protocol, defaults to false.
