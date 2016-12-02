@@ -8,7 +8,7 @@ In order to create a cluster of netty-socketio servers as to improve the availab
     Redisson redisson = Redisson.create(redissonConfig);
 
     // Instantiate RedissonClientStoreFactory
-    RedissonStoreFactory redisStoreFactory = new RedissonStoreFactory();
+    RedissonStoreFactory redisStoreFactory = new RedissonStoreFactory(redisson);
 
     // Instantiate SocketIO Configuration
     Configuration config = new Configuration();
