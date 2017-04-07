@@ -28,6 +28,10 @@ Netty-socketio can be configured by means of a Configuration object provided dur
      * If the length of the aggregated content exceeds this value, a TooLongFrameException will be raised.
 * **setTransports**  Transports supported by server, defaults to [Transport.WEBSOCKET, Transport.FLASHSOCKET, Transport.XHRPOLLING]. Cannot be empty list
 
+### SocketConfig
+
+* **setReuseAddress**
+
 ## Usage example
 
         Configuration config = new Configuration();
