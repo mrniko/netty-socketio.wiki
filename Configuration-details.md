@@ -39,4 +39,9 @@ Netty-socketio can be configured by means of a Configuration object provided dur
         config.setPort(1337);
         config.setCloseTimeout(30);
         
+        SocketConfig socketConfig = new SocketConfig();
+        socketConfig.setReusAddress(true);
+        
+        config.setSocketConfig(socketConfig);
+
         SocketIOServer server = new SocketIOServer(config);
