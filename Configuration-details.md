@@ -40,7 +40,7 @@ Netty-socketio can be configured by means of a Configuration object provided dur
         config.setCloseTimeout(30);
         
         SocketConfig socketConfig = new SocketConfig();
-        socketConfig.setReusAddress(true);
+        socketConfig.setReuseAddress(true);
         
         config.setSocketConfig(socketConfig);
 
