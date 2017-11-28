@@ -5,7 +5,7 @@ In order to create a cluster of netty-socketio servers as to improve the availab
     redissonConfig.useSingleServer().setAddress("127.0.0.1:6379");
 
     // Instantiate Redisson connection
-    Redisson redisson = Redisson.create(redissonConfig);
+    RedissonClient redisson = Redisson.create(redissonConfig);
 
     // Instantiate RedissonClientStoreFactory
     RedissonStoreFactory redisStoreFactory = new RedissonStoreFactory(redisson);
