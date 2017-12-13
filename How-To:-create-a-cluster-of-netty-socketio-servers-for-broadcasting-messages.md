@@ -1,4 +1,4 @@
-In order to create a cluster of netty-socketio servers as to improve the availability (fail-over, etc) you can use Redisson or Hazelcast as StoreFactory. Use the following code snippet as a guide:
+In order to create a cluster of netty-socketio servers for broadcasting messages across multiple servers, you can use Redisson or Hazelcast as StoreFactory. Use the following code snippet as a guide:
 
     // Instantiate Redisson configuration
     Config redissonConfig = new Config();
@@ -18,3 +18,5 @@ In order to create a cluster of netty-socketio servers as to improve the availab
 
     // Instantiate SocketIO Server
     SocketIOServer server = new SocketIOServer(config);
+
+Please be aware that this approach won't provide automatic failover as stated [here](#494).
