@@ -19,4 +19,4 @@ In order to create a cluster of netty-socketio servers for broadcasting messages
     // Instantiate SocketIO Server
     SocketIOServer server = new SocketIOServer(config);
 
-Please be aware that this approach won't provide automatic failover as stated [here](#494).
+Please be aware that this approach won't provide automatic failover as stated [here](https://github.com/mrniko/netty-socketio/issues/494). Check this [wiki](https://github.com/mrniko/netty-socketio/wiki/How-To:-create-a-cluster-of-netty-socketio-servers-for-high-availabiliy-(i.e.-failover)-purposes) page about failover approach.
