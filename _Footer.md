@@ -1,1 +1,0 @@
-无法通过ws的方式连接，也就是说 缺少 pipeline().addLast(new WebSocketServerProtocolHandler("/ws", "WebSocket", true, 65536 * 10))，并且查看源码 没有看到可以增加这个的方法
